@@ -1,6 +1,5 @@
 Hello World!
 
-https://github.com/nydialane/SEC-110/wiki/_new
 Welcome to the SEC-110 wiki!
 
 
