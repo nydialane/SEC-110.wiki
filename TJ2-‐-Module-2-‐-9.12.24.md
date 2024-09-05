@@ -1,5 +1,7 @@
 
 _**Phrases:**_ 
+
+
 **Social Engineering** - means of eliciting information or convincing a user to take action that weakens security
 
 **Phishing** - sending an email message or displaying a web announcement that falsely claims to be from a legitimate source in attempt to trick the user into taking action
