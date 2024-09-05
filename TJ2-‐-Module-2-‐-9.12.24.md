@@ -46,3 +46,9 @@
 * tokenization 
 * restrictions 
 * segmentation
+
+**Three states of data:**
+
+* data in processing
+* data in transit
+* data at rest
