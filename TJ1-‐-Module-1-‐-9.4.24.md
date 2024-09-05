@@ -28,12 +28,22 @@ Principles of security:
 
 * ensures that only approved individuals may access information
 
-- Integrity
+-Integrity
 
-- Availiability 
+* ensures that information is correct and unaltered
 
-- Authentication
+-Availability 
 
-- Authorization
+* ensures that information is accessible to authorized users
 
-- Accounting
+-Authentication
+
+* is the act of ensuring a user's credentials as authentic
+
+-Authorization
+
+* grants permission for a user to take a particular action
+
+-Accounting
+
+* creates a record that is preserved of who accessed the network, what resources they accessed, and when they disconnected from the network
