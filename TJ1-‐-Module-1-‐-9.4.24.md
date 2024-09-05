@@ -22,7 +22,7 @@
 
 # _**Concepts:**_
 
-Principles of security:
+**Principles of security:**
  
 -Confidentiality
 
