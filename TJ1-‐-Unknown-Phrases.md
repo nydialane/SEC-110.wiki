@@ -14,6 +14,6 @@
 
 **Attack Surface/Threat Vector** - a digital platform that threat actors target for their exploits
 
-**Vulnerability **- state of being exposed to the possibility of being attacked or harmed
+**Vulnerability** - state of being exposed to the possibility of being attacked or harmed
 
-**Framework **- a series of documented processes used to define policies and procedures for the implementation and management of security controls in an enterprise environment
+**Framework** - a series of documented processes used to define policies and procedures for the implementation and management of security controls in an enterprise environment
