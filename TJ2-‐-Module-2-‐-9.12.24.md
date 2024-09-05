@@ -30,6 +30,8 @@
 
 **Data Sovereignty** - the country-specific requirements that apply to data 
 
+**Geolocation** - a term encompassing all techniques that identify the data's location
+
 # _**Concepts:**_ 
 
 **Ways attackers gain trust:**
