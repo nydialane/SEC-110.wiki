@@ -24,7 +24,7 @@
 
 Principles of security:
  
-- Confidentiality
+-Confidentiality
 
 * ensures that only approved individuals may access information
 
