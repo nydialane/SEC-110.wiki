@@ -1,3 +1,5 @@
+# _**Phrases:**_
+
 **DID** - Defense in Depth
 
 **Unskilled Attackers** - those who want to perform attacks yet lack the technical knowledge to carry them out
@@ -17,3 +19,19 @@
 **Vulnerability** - state of being exposed to the possibility of being attacked or harmed
 
 **Framework** - a series of documented processes used to define policies and procedures for the implementation and management of security controls in an enterprise environment
+
+# _**Concepts:**_
+
+Principles of security:
+ 
+- Confidentiality
+
+- Integrity
+
+- Availiability 
+
+- Authentication
+
+- Authorization
+
+- Accounting
