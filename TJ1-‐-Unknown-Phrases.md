@@ -1,6 +1,6 @@
-**DID **- Defense in Depth
+**DID** - Defense in Depth
 
-**Unskilled Attackers **- those who want to perform attacks yet lack the technical knowledge to carry them out
+**Unskilled Attackers** - those who want to perform attacks yet lack the technical knowledge to carry them out
 
 **Shadow IT** - the process of bypassing corporate approval for technology purchases
 
@@ -8,7 +8,7 @@
 
 **Nation-State Actors** - governments are increasingly employing their own state-sponsored attackers to launch cyberattacks against their foes
 
-**Advanced Persistent Threat (APT) **- a new class of attacks that use innovative attack tools that silently extract data over an extended period of time
+**Advanced Persistent Threat (APT)** - a new class of attacks that use innovative attack tools that silently extract data over an extended period of time
 
 **Supply Chain** - a network that moves a product from its creation to the end-user
 
