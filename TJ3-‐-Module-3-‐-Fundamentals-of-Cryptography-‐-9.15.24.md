@@ -22,6 +22,8 @@
 
 **Key** - a mathematical value entered into the algorithm to produce ciphertext
 
+
+
 # _**Concepts:**_
 
 **Benefits of Cryptography:**
@@ -36,7 +38,13 @@
 
 * Obfuscation - makes something obscure or unclear
 
+**Cryptography Algorithms:**
 
+* Hash Algorithms 
+
+* Symmetric Cryptographic Algorithms
+
+* Asymmetric Cryptographic Algorithms
 
 
 
