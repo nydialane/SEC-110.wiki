@@ -14,9 +14,16 @@
 
 * the reverse is decryption
 
+**Plaintext** - unencrypted data that is input for encryption or is the output of decryption
 
+**Ciphertext** - the scrambled and unreadable output of encryption
 
+**Cleartext** - unencrypted data that is not intended to be encrypted
 
+Key - a mathematical value entered into the algorithm to produce ciphertext
 
-Concepts:
+# _**Concepts:**_
 
+Benefits of Cryptography:
+
+* 
