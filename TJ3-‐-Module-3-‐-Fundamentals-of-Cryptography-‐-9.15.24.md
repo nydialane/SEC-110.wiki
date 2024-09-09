@@ -40,7 +40,7 @@
 
 * It is primarily used for comparison purposes
 
-Symmetric Cryptographic Algorithms - use the same key to encrypt and decrypt data
+**Symmetric Cryptographic Algorithms** - use the same key to encrypt and decrypt data
 
 * also called private key cryptography
 
