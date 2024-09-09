@@ -22,6 +22,25 @@
 
 **Key** - a mathematical value entered into the algorithm to produce ciphertext
 
+**One-time Pad (OTP)** - A secure cryptographic algorithm that is hand-calculated; combines plaintext with a random key
+
+* a pad is a long sequence of random letters
+
+* to decipher the message, the recipient must have a copy of the pad
+
+**Stream Cipher** - takes one character and replaces it with another
+
+**Block Cipher** - manipulates an entire block of plaintext at one time
+
+**Sponge Function** - takes as input a string of any length and returns a string of any requested variable length
+
+**Hash Algorithm** - creates a unique “digital fingerprint” of a set of data and is commonly called hashing
+
+* This fingerprint called a digest (sometimes called a message digest or hash), represents the contents
+
+* It is primarily used for comparison purposes
+
+
 
 
 # _**Concepts:**_
@@ -38,13 +57,19 @@
 
 * Obfuscation - makes something obscure or unclear
 
-**Cryptography Algorithms:**
+Cryptography Algorithms: 
 
-* Hash Algorithms 
+* Hash algorithms
 
-* Symmetric Cryptographic Algorithms
+− Secure Hash Algorithm (SHA)
+− RipeMD
+− Whirlpool
 
-* Asymmetric Cryptographic Algorithms
+* Symmetric cryptographic algorithms
+
+* Asymmetric cryptographic algorithms
+
+
 
 
 
