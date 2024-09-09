@@ -40,6 +40,11 @@
 
 * It is primarily used for comparison purposes
 
+Symmetric Cryptographic Algorithms - use the same key to encrypt and decrypt data
+
+* also called private key cryptography
+
+
 
 
 
@@ -62,10 +67,17 @@ Cryptography Algorithms:
 * Hash algorithms
 
 − Secure Hash Algorithm (SHA)
+
 − RipeMD
+
 − Whirlpool
 
 * Symmetric cryptographic algorithms
+
+− Advanced Encryption Standard (AES)
+
+− Blowfish and Twofish
+
 
 * Asymmetric cryptographic algorithms
 
