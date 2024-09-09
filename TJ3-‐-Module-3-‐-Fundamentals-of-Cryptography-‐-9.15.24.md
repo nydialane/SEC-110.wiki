@@ -1,4 +1,4 @@
-_**# Phrases:**_
+# _**Phrases:**_
 
 **Metadata** - data used to describe the content or structure of the actual data
 
