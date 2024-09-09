@@ -20,10 +20,23 @@
 
 **Cleartext** - unencrypted data that is not intended to be encrypted
 
-Key - a mathematical value entered into the algorithm to produce ciphertext
+**Key** - a mathematical value entered into the algorithm to produce ciphertext
 
 # _**Concepts:**_
 
-Benefits of Cryptography:
+**Benefits of Cryptography:**
 
-* 
+* Confidentiality - ensures only authorized parties can view it
+
+* Integrity - ensures information is correct and unaltered
+
+* Authentication - ensures sender can be verified through cryptography
+
+* Nonrepudiation - proves that a user performed an action
+
+* Obfuscation - makes something obscure or unclear
+
+
+
+
+
