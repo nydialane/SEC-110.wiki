@@ -83,7 +83,7 @@ prove message integrity
 
 * Obfuscation - makes something obscure or unclear
 
-**Cryptography Algorithms: **
+**Cryptography Algorithms:**
 
 * Hash algorithms
 
