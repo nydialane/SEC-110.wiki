@@ -57,15 +57,15 @@ prove message integrity
 
 * It performs accelerated symmetric and asymmetric encryption
 
-**Self-encrypting drives (SEDs)** - drives that can protect all data written to them
+**Self-Encrypting Drives (SEDs)** - drives that can protect all data written to them
 
-**Full-disk encryption (FDE)** - protects all data on a hard drive
+**Full-Disk Encryption (FDE)** - protects all data on a hard drive
 
 **Trusted Platform Module (TPM)** - an international standard for cryptoprocessors that provide cryptographic services
 
-**Collision attack** - an attempt to find two input strings of a hash function that produce the same hash result
+**Collision Attack** - an attempt to find two input strings of a hash function that produce the same hash result
 
-**Birthday attack** - based on the birthday paradox, which says that for there to be a 50 percent chance that someone in a given room shares your birthday, 253 people would need to be in the room
+**Birthday Attack** - based on the birthday paradox, which says that for there to be a 50 percent chance that someone in a given room shares your birthday, 253 people would need to be in the room
 
 
 
