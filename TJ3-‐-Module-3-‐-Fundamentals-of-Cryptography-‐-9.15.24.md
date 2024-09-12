@@ -65,9 +65,6 @@ prove message integrity
 
 **Collision Attack** - an attempt to find two input strings of a hash function that produce the same hash result
 
-**Birthday Attack** - based on the birthday paradox, which says that for there to be a 50 percent chance that someone in a given room shares your birthday, 253 people would need to be in the room
-
-
 
 # _**Concepts:**_
 
