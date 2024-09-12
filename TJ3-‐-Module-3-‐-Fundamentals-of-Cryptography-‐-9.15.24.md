@@ -48,6 +48,25 @@
 
 * also called public key cryptography
 
+**Digital Signature Algorithm (DSA)** - creates a digital signature which can verify the sender, prevent the sender from disowning the message, and
+prove message integrity
+
+**Volume-level encryption** - protects a volume, which is a section of a drive that is accessible by a user and has a file system associated with it
+
+**Hardware security model (HSM)** - a removable external cryptographic device that includes an onboard key generator and key storage facility
+
+* It performs accelerated symmetric and asymmetric encryption
+
+**Self-encrypting drives (SEDs)** - drives that can protect all data written to them
+
+**Full-disk encryption (FDE)** - protects all data on a hard drive
+
+**Trusted Platform Module (TPM)** - an international standard for cryptoprocessors that provide cryptographic services
+
+**Collision attack** - an attempt to find two input strings of a hash function that produce the same hash result
+
+**Birthday attack** - based on the birthday paradox, which says that for there to be a 50 percent chance that someone in a given room shares your birthday, 253 people would need to be in the room
+
 
 
 # _**Concepts:**_
@@ -64,7 +83,7 @@
 
 * Obfuscation - makes something obscure or unclear
 
-Cryptography Algorithms: 
+**Cryptography Algorithms: **
 
 * Hash algorithms
 
