@@ -44,7 +44,9 @@
 
 * also called private key cryptography
 
+**Asymmetric Cryptographic Algorithms** -  use two mathematically related keys known as the public key and the private key
 
+* also called public key cryptography
 
 
 
@@ -82,6 +84,15 @@ Cryptography Algorithms:
 * Asymmetric cryptographic algorithms
 
 
+**Important principles regarding asymmetric cryptography:**
+
+− Key pairs
+
+− Public key
+
+− Private key
+
+− Both directions - keys can work in both directions
 
 
 
