@@ -40,13 +40,13 @@ TJ5 - Module 5
 
 **Jailbreaking/Rooting** - users circumvent the built-in installation limitation on their smartphone to download from an unofficial third-party app store
 
-**Segmentation** - separates business data from personal data on mobile devices
-
-**Containerization** - separating storage into business and person "containers" 
-
 - called jailbreaking on Apple iOS 
 
 - called rooting on Android
+
+**Segmentation** - separates business data from personal data on mobile devices
+
+**Containerization** - separating storage into business and person "containers" 
 
 **Mobile Device Management (MDM)** - tools allow a device to be managed remotely by an organization
 
